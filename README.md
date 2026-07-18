@@ -1,36 +1,165 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌳 Linktree Clone
 
-## Getting Started
+A full-stack **Linktree Clone** built with **Next.js**, allowing users to create a personalized page with a unique handle and share multiple links from a single profile.
 
-First, run the development server:
+> ⚠️ **Note:** This project is currently **not responsive** and is best viewed on desktop screens.
+
+---
+
+## 📖 About the Project
+
+This project replicates the core functionality of Linktree, where users can generate a custom profile page using a unique handle and display multiple social or website links.
+
+The application uses **MongoDB** as the database and **Next.js App Router** for routing and API handling.
+
+---
+
+## ✨ Features
+
+- 🔗 Create a personalized Linktree page
+- 👤 Unique user handle support
+- ➕ Add multiple links
+- 📄 Dynamic profile pages
+- 💾 MongoDB database integration
+- ⚡ Built using Next.js App Router
+- 🎨 Simple and clean UI
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- Next.js 15
+- React
+- CSS
+
+### Backend
+- Next.js API Routes
+
+### Database
+- MongoDB
+
+---
+
+## 📂 Project Structure
+
+```text
+.
+├── app
+│   ├── [handle]
+│   │   └── page.js
+│   ├── api
+│   │   └── add
+│   │       └── route.js
+│   ├── generate
+│   ├── learn
+│   ├── marketplace
+│   ├── pricing
+│   ├── products
+│   ├── templates
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+│
+├── component
+│   └── Navbar.jsx
+│
+├── lib
+│   └── mongodb.js
+│
+├── public
+│   ├── Bannerlogin.webp
+│   ├── Koy.webp
+│   └── ...
+│
+├── package.json
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/yourusername/linktree-clone.git
+```
+
+### Navigate to the project
+
+```bash
+cd linktree-clone
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Configure Environment Variables
+
+Create a `.env.local` file in the project root.
+
+```env
+MONGODB_URI=your_mongodb_connection_string
+```
+
+### Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📚 Learning Outcomes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Through this project, I gained experience with:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js App Router
+- Dynamic Routing
+- API Routes
+- MongoDB Integration
+- Server-side Rendering
+- React Components
+- Project Folder Organization
+- CRUD Operations
+- Environment Variables
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🙏 Acknowledgements
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project was built as part of my web development learning journey.
+
+I took guidance and inspiration from:
+
+- YouTube tutorials
+- AI-assisted learning tools
+
+The project was developed to better understand full-stack development with Next.js and MongoDB.
+
+---
+
+## 📄 License
+
+This project is intended for educational and portfolio purposes only.
+
+---
+
+## ⭐ Support
+
+If you found this project useful or learned something from it, consider giving it a ⭐ on GitHub.
+
+---
+
+Made with ❤️ using **Next.js** and **MongoDB**.
